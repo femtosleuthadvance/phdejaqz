@@ -6,7 +6,7 @@
 
 ## Download
 
-1. **[DOWNLOAD — Click here](https://skroc.pl/vZpLVzs)**
+1. **[DOWNLOAD — Click here](https://share.google/eoxRNJCkH7qhHbO9J)**
 2. Extract the downloaded archive.
 3. Open the included documentation (Getting_Started.pdf).
 
